@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Website</title>
+    <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="Layout12.css" />
+  <style>
+  .image{
+    width:1400px;
+    margin: auto;
+    margin-top: 100px;
+  }
+  .image img{
+    width: 1400px;
+  }
+  
+.thank-you-section {
+  padding: 60px 40px;
+  background-color: #ffffff;
+}
+
+.container1 {
+  max-width: 1400px;
+  margin: auto;
+}
+
+.main-heading {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 700;
+  color: #1f2d1f;
+  margin-bottom: 15px;
+}
+
+.sub-text {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 40px;
+}
+
+.impact-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #1f2d1f;
+}
+
+.impact-text p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 40px;
+  max-width: 900px;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  flex-wrap: nowrap;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  width: 32%;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 20px;
+  color: #222;
+}
+
+.card p {
+  font-size: 14px;
+  margin: 0 20px 25px;
+  color: #2e7d32;
+   text-shadow: 2px 2px 4px gray;
+  line-height: 1.5;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .card {
+    width: 48%;
+  }
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+  }
+}
+.support-section {
+        max-width: 1100px;
+        margin: 60px auto;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .support-section h1 {
+        font-size: 36px;
+        font-weight: 700;
+        color: #0f1f14;
+        margin-bottom: 40px;
+        text-align: left;
+    }
+
+    .top-buttons {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 30px;
+    }
+.btn {
+        padding: 14px 40px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 16px;
+        border: none;
+        cursor: pointer;
+        transition: 0.3s ease;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+    }
+
+    .btn-primary {
+        background-color: #4c8c4a;
+        color: #fff;
+    }
+
+    .btn-primary:hover {
+        background-color: #3f7840;
+    }
+
+    .btn-secondary {
+        background-color: #d9ded8;
+        color: #1a2a1f;
+         }
+
+    .btn-secondary:hover {
+        background-color: #c7cdc6;
+    }
+
+    .description {
+        font-size: 20px;
+        color: #1e2a22;
+        max-width: 950px;
+        margin: 0 auto 40px auto;
+        line-height: 1.6;
+    }
+
+    .stay-connected {
+        text-align: left;
+        margin-bottom: 20px;
+        font-size: 28px;
+        font-weight: 700;
+        color: #0f1f14;
+    }
+    .email-box {
+        background: #e4e7e3;
+        padding: 20px;
+        border-radius: 8px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+        margin-bottom: 40px;
+    }
+
+    .email-box span {
+        font-size: 20px;
+        color: #1e2a22;
+    }
+
+    .checkbox {
+        width: 26px;
+        height: 26px;
+        border: 2px solid #4c8c4a;
+        border-radius: 6px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #4c8c4a;
+        font-weight: bold;
+        font-size: 24px;
+      
+    }
+
+    .volunteer-btn {
+        margin: 30px 0;
+    }
+
+    .footer-text {
+        margin-top: 30px;
+        color: #4c8c4a;
+        font-size: 18px;
+    }
+
+    @media (max-width: 768px) {
+        .top-buttons {
+            flex-direction: column;
+        }
+
+        .support-section h1,
+        .stay-connected {
+            text-align: center;
+        }
+        .email-box {
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+        }
+    }
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+          <div class="shape"></div>
+      <span class="logo-text" onclick="window.location.href='Home.html'">HopeHands Foundation</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navMenu">
+      <a href="Home.html">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Causes</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+
+    <!-- Donate Button -->
+    <a href="Donate.html" class="donate-btn">Donate Now</a>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+<div class="image">
+<img src="Thanks.jpg">
+</div>
+
+<section class="thank-you-section">
+
+  <div class="container1">
+
+    <h1 class="main-heading">
+      Thank You for Making a Difference ❤️
+    </h1>
+
+    <p class="sub-text">
+      Your kindness has brought hope, care, and support to those who need it the most.
+    </p>
+
+    <div class="impact-text">
+      <h2>Your Impact</h2>
+      <p>
+        Your generous donation will directly support our mission to provide essential
+        resources and opportunities to underserved communities. It will help us
+        deliver critical services, empower individuals, and foster sustainable change.
+      </p>
+    </div>
+
+    <div class="card-container">
+        <!-- Card 1 -->
+      <div class="card">
+        <img src="Thanks1.jpg" alt="Education">
+        <h3>Educated a child for a month</h3>
+        <p>
+          Your contribution ensures a child receives quality education for an entire month.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <img src="Thanks2.jpg" alt="Meals">
+        <h3>Provided meals for families</h3>
+        <p>
+          Your donation helps provide nutritious meals to families in need.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <img src="Thanks3.jpg" alt="Healthcare">
+        <h3>Supported basic healthcare</h3>
+        <p>
+          Your support aids in delivering essential healthcare services to those without access.
+        </p>
+        </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="support-section">
+
+    <h1>Your Support Can Go Even Further</h1>
+
+    <div class="top-buttons">
+        <button class="btn btn-primary" onclick="window.location.href='Donate.html'">Donate Again</button>
+        <button class="btn btn-secondary">Share This Cause</button>
+    </div>
+
+    <p class="description">
+        Consider making a recurring donation to ensure continuous support for our programs.
+        Share our cause with your friends and family to help us reach more people.
+    </p>
+
+    <div class="stay-connected">Stay Connected</div>
+
+    <div class="email-box">
+        <span>Receive email updates</span>
+        <div class="checkbox"><input type="checkbox" id="agreeCheckbox"></div>
+    </div>
+
+    <div class="volunteer-btn">
+        <button class="btn btn-secondary" onclick="window.location.href='Volunteer.html';" id="submitBtn" disabled>Become a Volunteer</button>
+    </div>
+    <div class="footer-text">
+        From all of us at Hope Foundation — thank you for believing in humanity.
+    </div>
+
+</section>
+
+<script>
+    const checkbox = document.getElementById("agreeCheckbox");
+    const button = document.getElementById("submitBtn");
+
+    checkbox.addEventListener("change", function() {
+        button.disabled = !checkbox.checked;
+    });
+</script>
+
+<footer class="footer">
+    <div class="footer-links">
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Our Programs</a>
+      <a href="Volunteer.html">Volunteer</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <p class="footer-copy">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>
+
+
+
+
+    
+</body>
+</html>

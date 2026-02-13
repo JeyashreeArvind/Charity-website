@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Website</title>
+    <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="Layout12.css" />
+  <style>
+
+.causes-section {
+    padding: 60px 20px;
+}
+
+.container1 {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.section-header p {
+    font-size: 22px;
+    color: #6b7280;
+    max-width: 1430px;
+    margin-bottom: 40px;
+}
+
+.cause-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 50px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cause-image img {
+    width: 100%;
+    max-width: 520px;
+}
+
+.cause-content {
+    width:600px;
+}
+
+.cause-content h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.cause-content p {
+    font-size: 22px;
+    color: #6b7280;
+    margin-bottom: 15px;
+    line-height: 1;
+}
+
+.donate-btn {
+    margin-top: 20px;
+    padding: 14px 32px;
+    font-size: 22px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2f4da0;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(47, 77, 160, 0.4);
+    transition: all 0.3s ease;
+    float: right;
+}
+
+.donate-btn:hover {
+    background-color: #1f3575;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .cause-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cause-image img {
+        max-width: 300px;
+    }
+}
+
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+          <div class="shape"></div>
+      <span class="logo-text" onclick="window.location.href='Home.html'">HopeHands Foundation</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navMenu">
+      <a href="Home.html">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html" class="active">Causes</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+
+    <!-- Donate Button -->
+    <a href="Donate.html" class="donate-btn">Donate Now</a>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+<section class="causes-section">
+    <div class="container1">
+        <div class="section-header">
+            <h2>Our Causes</h2>
+            <p>
+                Explore the various initiatives and projects we are dedicated to supporting.
+                Your contribution can make a significant difference in the lives of those in need.
+            </p>
+        </div>
+
+        <div class="cause-card">
+            <div class="cause-image">
+                <img src="Cause1.jpg" alt="Healthcare for Children">
+            </div>
+
+            <div class="cause-content">
+                <h3>Healthcare for Children</h3>
+                 <p>
+                    Many children lack access to basic healthcare, leading to preventable
+                    diseases and suffering. We aim to bridge this gap by providing
+                    comprehensive medical support.
+                </p>
+                <p>
+                    Your donation will help provide essential medical care, including
+                    surgeries, treatments, and rehabilitation, to children suffering
+                    from critical illnesses.
+                </p>
+                <button class="donate-btn" onclick="goToDonate('Healthcare for Children')" >Donate for this cause</button> 
+               
+            </div>
+             
+        </div>
+
+        <div class="cause-card">
+            <div class="cause-image">
+                <img src="Cause2.jpg" alt="Education for Children">
+            </div>
+
+            <div class="cause-content">
+                <h3>Education for Children</h3>
+                 <p>
+                    Education is a fundamental right, yet many children are deprived of it due to poverty.
+                    We strive to provide quality education and resources to these children. 
+                </p>
+                <p>
+                    Your support will fund educational programs, school supplies, and mentorship opportunities 
+                    for underpivileged children, helping them achieve their full potential.
+                </p>
+
+                <button class="donate-btn" onclick="goToDonate('Education for Children')">Donate for this cause</button>
+            </div>
+        </div>
+
+        <div class="cause-card">
+            <div class="cause-image">
+                <img src="Cause3.jpg" alt="Poverty Relief">
+            </div>
+
+            <div class="cause-content">
+                <h3>Poverty Relief</h3>
+                 <p>
+                    Poverty affects millions, leading to hunger, homelessness, and 
+                    lack of basic necessities. We work to alleviate poverty by 
+                    providing essential resources and support.
+                </p>
+                <p>
+                   Your contribution will help us provide nutritious meals,clean water, 
+                   and safe shelter to families striggling with poverty, ensuring their basic needs are met.
+                </p>
+
+                <button class="donate-btn" onclick="goToDonate('Poverty Relief')">Donate for this cause</button>
+            </div>
+        </div>
+
+        <div class="cause-card">
+            <div class="cause-image">
+                <img src="Cause4.jpg" alt="Environmental Sustainability">
+            </div>
+
+            <div class="cause-content">
+                <h3>Environmental Sustainability</h3>
+                 <p>
+                    Protecting our planet is crucial for future generations. We focus 
+                    on environmental conservation and sustainability to ensure a healthy world for all.
+                </p>
+                <p>
+                    Your donation will support our efforts to protect the environment, 
+                    promote sustainable practices, and raise awareness about climate change.
+                </p>
+
+                <button class="donate-btn" onclick="goToDonate('Environmental regrowth')">Donate for this cause</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+function goToDonate(cause) {
+    // Redirect to second page with selected cause in URL
+    window.location.href = "Donate.html?cause=" + encodeURIComponent(cause);
+}
+</script>
+
+
+<footer class="footer">
+    <div class="footer-links">
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Our Programs</a>
+      <a href="Volunteer.html">Volunteer</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <p class="footer-copy">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>    
+</body>
+</html>

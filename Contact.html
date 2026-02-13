@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Website</title>
+    <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="Layout12.css" />
+  <style>
+
+.contact-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-section h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #222;
+}
+
+/* Contact Cards */
+.contact-cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 20px 35px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 22px;
+    font-weight: 600;
+    color:black;
+    transition: 0.3s ease;
+}
+
+.card i {
+    font-size: 24px;
+    color:black;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 18px rgba(0,0,0,0.15);
+}
+
+/* Map Section */
+.map-container {
+    width: 100%;
+    height: 100vh;
+}
+
+.map-container img{
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+.support-section {
+    padding: 60px 20px;
+}
+
+.container1 {
+    max-width: 1400px;
+    margin: auto;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #222;
+}
+
+.description {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.card-container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card1 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 25px;
+    border-radius: 10px;
+    background-color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card1 i {
+    font-size: 22px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Green Card */
+.green {
+    border: 2px solid #28a745;
+    color: #28a745;
+}
+
+/* Blue Card */
+.blue {
+    border: 2px solid #007bff;
+    color: #007bff;
+}
+
+/* Red Card */
+.red {
+    border: 2px solid #dc3545;
+    color: #dc3545;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .card-container {
+        flex-direction: column;
+    }
+}
+
+
+  </style>
+</head>
+<body>
+<header class="header">
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+          <div class="shape"></div>
+      <span class="logo-text" onclick="window.location.href='Home.html'">HopeHands Foundation</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navMenu">
+      <a href="Home.html">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Causes</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html" class="active">Contact</a>
+    </nav>
+
+    <!-- Donate Button -->
+    <a href="Donate.html" class="donate-btn">Donate Now</a>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+<section class="contact-section">
+    <h1>Get in Touch With Us</h1>
+
+    <div class="contact-cards">
+        <div class="card">
+            <i class="fa-solid fa-envelope"></i>
+            <span>support@hopehands.org</span>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-phone"></i>
+            <span>+91 98765 43210</span>
+        </div>
+
+        <div class="card">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Chennai, India</span>
+        </div>
+    </div>
+
+    <div class="map-container">
+        <img src="map.jpg">
+    </div>
+</section>
+
+<section class="support-section">
+    <div class="container1">
+        <h2>Support & Trust</h2>
+        <p class="description">
+            We believe in transparency, trust, and people-powered change.
+            Every volunteer helps us move closer to a better future.
+        </p>
+
+        <div class="card-container">
+            <div class="card green">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>Trusted by Volunteers</span>
+            </div>
+
+            <div class="card blue">
+                <i class="fa-solid fa-users"></i>
+                <span>Community Support</span>
+            </div>
+
+            <div class="card red">
+                <i class="fa-regular fa-heart"></i>
+                <span>Making a Difference</span>
+            </div>
+        </div>
+    </div>
+    </section>
+
+
+
+
+<footer class="footer">
+    <div class="footer-links">
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Our Programs</a>
+      <a href="Volunteer.html">Volunteer</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <p class="footer-copy">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>
+
+
+
+
+    
+</body>
+</html>

@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Charity Website</title>
+
+  <!-- Inter Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="Layout12.css" />
+
+  <style>
+    
+/* HERO SECTION */
+.hero {
+  min-height: 110vh;
+  background-image: url('hero.jpg');
+  width: 100%;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  margin-top: 50px;
+  padding: 60px 20px;
+  background-repeat: no-repeat;
+}
+
+.hero-container {
+  
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+/* TEXT CONTENT */
+.hero-content {
+    margin-top: 100px;
+  flex: 1;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  font-weight: bolder;
+}
+
+.hero-content p {
+  font-size: 24px;
+  max-width: 520px;
+  margin-bottom: 30px;
+  opacity: 0.95;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 14px 28px;
+  font-size: 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background-color: #1F3D8A;;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1F3D8A;;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: black;
+}
+
+.btn-secondary:hover {
+  background-color: #e8ebff;
+}
+
+/* IMAGE */
+.hero-image {
+  flex: 1;
+  text-align: right;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-image {
+    text-align: center;
+  }
+}
+
+.causes-section {
+  width:100%;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.mission-text {
+  max-width: 1400px;
+  margin: 0 auto 50px;
+  text-align: center;
+  font-size: 22px;
+  line-height: 1.7;
+  color: #374151;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.causes-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+/* Card */
+.cause-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cause-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.cause-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.cause-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 16px 16px 8px;
+   text-shadow: 2px 2px 4px #888888;
+}
+
+.cause-card p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #6b7280;
+   text-shadow: 2px 2px 4px #888888;
+  margin: 0 16px 20px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .causes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mission-text {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: 24px;
+  }
+
+  .causes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.buttons{
+    display: flex;
+    flex-direction: row;
+    gap:40px;
+    justify-content: center;
+    align-items: center;
+    
+}
+.btn1{
+    background-color: #1F3D8A;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    padding: 10px 42px;
+    font-size: 20px;
+    font-weight: 700;
+}
+.btn2{
+    background-color: #dbd8d8;
+    color: black;
+    padding: 10px 42px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 700;
+    border: none;
+}
+/* Impact Section */
+.impact-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.impact-section h2 {
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+.impact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.impact-card {
+  background: #e7e7e8;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: left;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.impact-card p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.impact-card h3 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+/* Testimonials */
+.testimonials {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.testimonials h2 {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.testimonial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 140px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+.testimonial-card {
+  background: #ffffff;
+  padding: 25px;
+  border: 1px solid rgb(111, 111, 111);
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+  text-align: left;
+}
+
+.user {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.user img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.user h4 {
+  font-size: 16px;
+}
+
+.user span {
+  font-size: 13px;
+  color: #666;
+}
+
+.stars {
+  color: #000;
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.testimonial-card p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.actions {
+  font-size: 14px;
+  color: #555;
+}
+
+  </style>
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+          <div class="shape"></div>
+      <span class="logo-text" onclick="window.location.href='Home.html'">HopeHands Foundation</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="navMenu">
+      <a href="Home.html" class="active">Home</a>
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Causes</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+
+    <!-- Donate Button -->
+    <a href="Donate.html" class="donate-btn">Donate Now</a>
+
+    <!-- Hamburger -->
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById("menuToggle");
+  const nav = document.getElementById("navMenu");
+
+  toggle.addEventListener("click", () => {
+    nav.classList.toggle("active");
+  });
+</script>
+
+<section class="hero">
+  <div class="hero-container">
+
+    <div class="hero-content">
+      <h1>Together, We Can Change Lives</h1>
+      <p>
+        Your kindness today can bring hope, health, and happiness to
+        someone in need.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="Donate.html" class="btn btn-primary">Donate Now</a>
+        <a href="Volunteer.html" class="btn btn-secondary">Become a Volunteer</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="causes-section">
+  <h2 style="text-align: center;margin-bottom: 50px; font-size: 28px;">Our Mission</h2>
+  <p class="mission-text">
+    At HopeHands Foundation, our mission is to empower communities and transform lives through compassionate action
+    and sustainable solutions. We are dedicated to providing essential resources, fostering education, and promoting
+    well-being for those facing adversity. Together, we strive to build a brighter future, one hand at a time.
+  </p>
+
+  <h2 class="section-title">Our Causes</h2>
+
+  <div class="causes-grid">
+    <div class="cause-card">
+      <img src="Home1.jpg" alt="Education for Children">
+      <h3>Education for Children</h3>
+      <p>
+        Providing quality education and resources to underprivileged children,
+        ensuring they have the opportunity to succeed.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Home2.jpg" alt="Medical Support">
+      <h3>Medical Support</h3>
+      <p>
+        Offering medical assistance and healthcare support to those in need,
+        ensuring access to essential medical services.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Home3.jpg" alt="Food and Shelter">
+      <h3>Food & Shelter</h3>
+      <p>
+        Providing food, shelter, and basic necessities to individuals and
+        families facing hardship and homelessness.
+      </p>
+    </div>
+
+    <div class="cause-card">
+      <img src="Home4.jpg" alt="Disaster Relief">
+      <h3>Disaster Relief</h3>
+      <p>
+        Responding swiftly to natural disasters and providing immediate relief
+        and long-term support to affected communities.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="buttons">
+    <button class="btn1" onclick="window.location.href='Donate.html'">Donate</button>
+    <button class="btn2" onclick="window.location.href='Aboutus.html'">Learn More</button>
+</section>
+
+<!-- Impact Section -->
+  <section class="impact-section">
+    <h2>Impact Section</h2>
+
+    <div class="impact-cards">
+      <div class="impact-card">
+        <p>Lives Helped</p>
+        <h3>10,000+</h3>
+      </div>
+      <div class="impact-card">
+        <p>Volunteers</p>
+        <h3>500+</h3>
+      </div>
+      <div class="impact-card">
+        <p>Projects Completed</p>
+        <h3>120+</h3>
+      </div>
+    </div>
+  </section>
+
+  <section class="testimonials">
+    <h2>Stories / Testimonials</h2>
+
+    <div class="testimonial-cards">
+      <div class="testimonial-card">
+        <div class="user">
+          <img src="Sofia.jpg" alt="">
+          <div>
+            <h4>Sophia Carter</h4>
+            <span>2023-08-15</span>
+          </div>
+        </div>
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+          "HopeHands Foundation has truly made a difference in my life.
+          Their support helped me get back on my feet during a difficult time."
+        </p>
+    <div class="actions">
+          👍 12 &nbsp;&nbsp; 👎 2
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="user">
+          <img src="Ethan.jpg" alt="">
+          <div>
+            <h4>Ethan Bennett</h4>
+            <span>2023-07-22</span>
+          </div>
+        </div>
+
+        <div class="stars">★★★★★</div>
+
+         <p>
+          "Volunteering with HopeHands has been an incredibly rewarding
+          experience. Seeing the impact we make is truly inspiring."
+        </p>
+
+        <div class="actions">
+          👍 15 &nbsp;&nbsp; 👎 1
+        </div>
+      </div>
+
+      <div class="testimonial-card">
+        <div class="user">
+          <img src="Olivia.jpg" alt="">
+          <div>
+            <h4>Olivia Hayes</h4>
+            <span>2023-06-10</span>
+          </div>
+        </div>
+
+        <div class="stars">★★★★★</div>
+
+        <p>
+          "The dedication and compassion of HopeHands Foundation are unmatched.
+          They are a beacon of hope for so many."
+        </p>
+
+        <div class="actions">
+          👍 10 &nbsp;&nbsp; 👎 3
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-links">
+      <a href="Aboutus.html">About Us</a>
+      <a href="Causes.html">Our Programs</a>
+      <a href="Volunteer.html">Volunteer</a>
+      <a href="Donate.html">Donate</a>
+      <a href="Contact.html">Contact</a>
+    </div>
+
+    <div class="footer-social">
+      <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+      <a href="https://x.com/"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.linkedin.com/login"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <p class="footer-copy">
+      © 2024 HopeHands Foundation. All rights reserved.
+    </p>
+  </footer>
+
+
+</body>
+</html>
